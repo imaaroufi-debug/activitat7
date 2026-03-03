@@ -1,0 +1,7 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="A~acvkNs9D8$]Q[f.AUV" x="-468" y="-13"></block><block type="device_forever" id="V6t6:?SDyjWlK)e0(`L5" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="P[{=*ad)jFWZZ;~ISBbo"><field name="LEDS">`
+        . . # . . 
+        . # # . . 
+        . . # . . 
+        . . # . . 
+        . . # . .
+        `</field><next><block type="device_show_number" id="%[^VH;Kgf0G2=jyMNvna"><value name="number"><shadow type="math_number" id="FC_T!P1cuHTIpdbtpQ+L"><field name="NUM">1000</field></shadow></value><next><block type="basic_show_icon" id="-Zd7d}x!6aS4AHp(N$1a"><field name="i">IconNames.Sad</field><next><block type="device_show_number" id="rUWF4#Sd]09}HczaW|j8"><value name="number"><shadow type="math_number" id="u=pc,]=%7l#Lg_}JD@}%"><field name="NUM">500</field></shadow></value><next><block type="device_print_message" id="[/|c{+7v|ivK@gZzqjm["><value name="text"><shadow type="text" id="TD:=D`mKz8%.i.a{`YUm"><field name="TEXT">holaaaaaaaaaaaaaaaaaa</field></shadow></value><next><block type="device_show_number" id="@GRx{p8[uiZMIg[oM$$["><value name="number"><shadow type="math_number" id="tftiD#okT.WkcPWRkNUl"><field name="NUM">2000</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></statement></block></xml>
